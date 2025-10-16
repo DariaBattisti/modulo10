@@ -7,15 +7,15 @@
   <link rel="stylesheet" href="estilo.css">
 </head>
 <body>
-  <main class="wrap">
-    <section class="ventana" role="region" aria-labelledby="titulo">
-      <header class="ventana__header">
+  <main>
+    <section class="ventana">
+      <header>
         <h1 id="titulo">Ejercicio Módulo 10 - Validador de Cédula</h1>
       </header>
 
       <form class="form" novalidate>
-        <label for="cedula" class="form__label">Cédula (con o sin guiones)</label>
-        <input id="cedula" class="form__input" type="text" placeholder="001-1234567-3" required>
+        <label for="cedula">Cédula (con o sin guiones)</label>
+        <input id="cedula" type="text" required>
 
         <button type="submit">Validar</button>
 
@@ -39,3 +39,4 @@
   <script src="logica.js"></script>
 </body>
 </html>
+
