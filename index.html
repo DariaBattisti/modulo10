@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Validador de Cédula (UI)</title>
+  <link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+  <main class="wrap">
+    <section class="ventana" role="region" aria-labelledby="titulo">
+      <header class="ventana__header">
+        <h1 id="titulo">Ejercicio Módulo 10 - Validador de Cédula</h1>
+      </header>
+
+      <form class="form" novalidate>
+        <label for="cedula" class="form__label">Cédula (con o sin guiones)</label>
+        <input id="cedula" class="form__input" type="text" placeholder="001-1234567-3" required>
+
+        <button type="submit">Validar</button>
+
+        <p class="mensaje ">Introduzca cédula y presione Validar.</p>
+      <hr>
+
+        <p><strong>Cédulas de ejemplo:</strong></p>
+
+        <pre>
+00113918239 (correcta)
+03102736452 (incorecta)
+402-1335867-0 (correcta)
+        </pre>
+
+        <p>
+          Puede sombrear una de estas cédulas, copiarla y pegarla arriba para probar el validador.
+        </p>
+      </form>
+    </section>
+  </main>
+  <script src="logica.js"></script>
+</body>
+</html>
